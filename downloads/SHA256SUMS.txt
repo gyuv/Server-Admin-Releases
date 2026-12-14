@@ -13,3 +13,4 @@ fd8e43e16b2bae3e3862c03c4ace65c23df41c4ef1d3fc6499d7a9fb8bac6486  ServerAdminSui
 435b0a44e5ecdf45fc3f654a83beceefe7e385fc1cf718c1ecf508e6a1f4fccb  ServerAdminSuite-Setup-2.8.2.exe
 33364f4848c9fe1ad67a3f0681880e805812afb4ee4dc273992ea2ea92ac2fa7  ServerAdminSuite-Setup-2.8.3.exe
 64211dda2e328558d48736268b63e84ec8f31e80aa81facb7095ceba7ea1ad38  ServerAdminSuite-Setup-2.8.4.exe
+c9612d01622a18bc93bb1c6c91b900243d4728723d14986344aefe5c9dd446bf  ServerAdminSuite-Setup-2.8.5.exe
